@@ -186,7 +186,9 @@ section{scroll-margin-top:76px}
 @keyframes heroZoom{from{transform:scale(1.07)}to{transform:scale(1)}}
 .hero::after{
   content:"";position:absolute;inset:0;
-  background:linear-gradient(180deg, rgba(20,16,12,.44) 0%, rgba(20,16,12,.10) 34%, rgba(20,16,12,.30) 66%, rgba(20,16,12,.72) 100%);
+  background:
+    linear-gradient(90deg, rgba(18,14,10,.55) 0%, rgba(18,14,10,.22) 42%, rgba(18,14,10,0) 72%),
+    linear-gradient(180deg, rgba(20,16,12,.42) 0%, rgba(20,16,12,.10) 32%, rgba(20,16,12,.34) 66%, rgba(20,16,12,.76) 100%);
 }
 .hero-inner{
   position:relative;z-index:2;width:100%;max-width:1440px;margin:0 auto;
@@ -401,6 +403,7 @@ section{scroll-margin-top:76px}
   .menu-toggle{display:flex}
   .header-inner{height:64px}
   .hero{margin-top:-64px;min-height:88svh}
+  .hero::after{background:linear-gradient(180deg, rgba(18,14,10,.52) 0%, rgba(18,14,10,.16) 26%, rgba(18,14,10,.42) 60%, rgba(18,14,10,.86) 100%)}
   .hero-scroll{display:none}
   section{scroll-margin-top:64px}
   body{padding-bottom:70px}
@@ -688,7 +691,7 @@ section{scroll-margin-top:76px}
   </section>
 
   <!-- VISIT -->
-  <section class="section" id="visit">
+  <section class="section visit" id="visit">
     <div class="wrap">
       <div class="visit-grid">
         <div class="reveal">
