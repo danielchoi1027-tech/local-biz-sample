@@ -48,6 +48,12 @@ with sync_playwright() as p:
         report[name] = info
 
         pg.screenshot(path=f"{OUT}/live-{name}-fold.png")
+        if name == "mobile":
+            pg.click("#menuToggle")
+            pg.wait_for_timeout(600)
+            pg.screenshot(path=f"{OUT}/live-{name}-drawer.png")
+            pg.click("#drawerClose")
+            pg.wait_for_timeout(500)
         pg.screenshot(path=f"{OUT}/live-{name}-full.png", full_page=True)
         for sid in SECTIONS:
             el = pg.query_selector(f"#{sid}")
