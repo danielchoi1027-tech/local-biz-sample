@@ -300,6 +300,19 @@ section{scroll-margin-top:76px}
 .space-media img:nth-child(2){aspect-ratio:3/4;margin-bottom:clamp(24px,5vw,56px)}
 .space-media img:nth-child(3){grid-column:1/-1;aspect-ratio:16/9}
 
+/* ---------- film ---------- */
+.film-section{background:var(--paper);padding:clamp(64px,10vw,130px) 0}
+.film-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,84px);align-items:center}
+.film-copy .h2{margin-bottom:18px}
+.film-specs{margin-top:26px;border-top:1px solid var(--line)}
+.film-specs li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:12.5px;color:var(--ink-soft)}
+.film-specs b{font-weight:500;color:var(--ink)}
+.film-frame{display:flex;justify-content:center}
+.film-frame video{
+  width:min(320px,72vw);aspect-ratio:9/16;object-fit:cover;background:#1b1712;
+  border-radius:16px;box-shadow:0 26px 60px -22px rgba(33,28,22,.55);
+}
+
 /* ---------- reserve band ---------- */
 .reserve{
   position:relative;overflow:hidden;color:#fff;text-align:center;
@@ -376,7 +389,8 @@ section{scroll-margin-top:76px}
 
 /* ---------- responsive ---------- */
 @media (max-width: 1024px){
-  .story-grid,.space-grid,.visit-grid{grid-template-columns:1fr;gap:clamp(30px,5vw,48px)}
+  .story-grid,.space-grid,.visit-grid,.film-grid{grid-template-columns:1fr;gap:clamp(30px,5vw,48px)}
+  .film-frame{order:2}
   .story-media{order:-1}
   .story-media img{aspect-ratio:3/2}
   .space-media{order:2}
@@ -462,8 +476,9 @@ section{scroll-margin-top:76px}
     <a href="#story" data-close>브랜드 <i>01</i></a>
     <a href="#menu" data-close>메뉴 <i>02</i></a>
     <a href="#space" data-close>공간 <i>03</i></a>
-    <a href="#visit" data-close>오시는 길 <i>04</i></a>
-    <a href="#reserve" data-close>예약·문의 <i>05</i></a>
+    <a href="#film" data-close>홍보영상 <i>04</i></a>
+    <a href="#visit" data-close>오시는 길 <i>05</i></a>
+    <a href="#reserve" data-close>예약·문의 <i>06</i></a>
   </nav>
   <div class="drawer-foot">
     <a class="btn btn-dark btn-block" href="https://pf.kakao.com/_mildo" target="_blank" rel="noopener">카카오톡으로 예약하기</a>
@@ -633,6 +648,26 @@ section{scroll-margin-top:76px}
     </div>
   </section>
 
+  <!-- FILM -->
+  <section class="film-section" id="film">
+    <div class="wrap film-grid">
+      <div class="film-copy reveal">
+        <p class="label">04 — Film</p>
+        <h2 class="h2">15초면<br>충분합니다</h2>
+        <p class="lead">홈페이지에 쓴 사진 그대로 만든 세로형 홍보영상입니다.
+          인스타그램 릴스, 유튜브 쇼츠, 네이버 클립에 바로 올릴 수 있고, 매장 앞 화면에도 쓸 수 있습니다.</p>
+        <ul class="film-specs">
+          <li><b>길이</b><span>15초 · 소리 없이 봐도 이해되는 자막</span></li>
+          <li><b>규격</b><span>1080 × 1920 (9:16) · MP4</span></li>
+          <li><b>구성</b><span>매장 사진 3–5장 + 자막 + 배경음</span></li>
+        </ul>
+      </div>
+      <div class="film-frame reveal">
+        <video src="promo-sample-9x16.mp4" poster="img/v1.jpg" controls muted loop playsinline preload="metadata" aria-label="밀도 15초 홍보영상"></video>
+      </div>
+    </div>
+  </section>
+
   <!-- RESERVE -->
   <section class="reserve" id="reserve">
     <img src="img/v1.webp" alt="" aria-hidden="true" loading="lazy">
@@ -657,7 +692,7 @@ section{scroll-margin-top:76px}
     <div class="wrap">
       <div class="visit-grid">
         <div class="reveal">
-          <p class="label">04 — Visit</p>
+          <p class="label">05 — Visit</p>
           <h2 class="h2">사직동 골목,<br>모퉁이에서 만나요</h2>
           <dl>
             <div class="row"><dt>주소</dt><dd>광주광역시 남구 사직로 00, 1층<small>사직사거리에서 도보 3분</small></dd></div>

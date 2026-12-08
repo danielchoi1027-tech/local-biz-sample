@@ -13,12 +13,12 @@
 
 | 요소 | 내용 |
 |---|---|
-| 구조 | 히어로 → 브랜드 스토리 → 메뉴(가격표) → 공간 → 예약 CTA → 오시는 길 → 푸터 |
+| 구조 | 히어로 → 브랜드 스토리 → 메뉴(가격표) → 공간 → 홍보영상 → 예약 CTA → 오시는 길 → 푸터 |
 | 디자인 | 여백·타이포그래피·사진 비율·CTA 위치만 프리미엄 브랜드 사이트의 뼈대를 참고, 로고·사진·문구는 100% 새로 제작 |
 | 사진 | AI 생성 실사풍 이미지 5장 (텍스트·로고·워터마크 0건) |
 | 반응형 | 모바일 360px ~ 데스크톱 1920px, 가로 스크롤 없음 |
 | 동선 | 전화 · 카카오톡 예약 · 네이버 지도 · 카카오맵 버튼, 모바일 하단 고정 CTA |
-| 기술 | 정적 HTML/CSS/JS 1장 + 이미지, GitHub Pages 무료 호스팅 |
+| 기술 | 정적 HTML/CSS/JS 1장 + 이미지, GitHub Pages 무료 호스팅 (바로 올려 쓰는 15초 홍보영상 포함) |
 | SEO | title/description/OG 태그, LocalBusiness 구조화 데이터(JSON-LD) |
 
 ## 파일
@@ -32,7 +32,10 @@ img/coffee.webp|jpg       공간
 img/bread.webp|jpg        공간
 img/exterior.webp|jpg     공간
 img/v1|v2|v3.webp|jpg     9:16 세로 원본 (홍보영상 소스)
-promo-sample-9x16.mp4     15초 홍보영상 샘플
+promo-sample-9x16.mp4     15초 홍보영상 샘플 (사이트 04번 섹션에서 재생)
+bgm.mp3                   배경음 원본
+build_promo_assets.py     자막·엔드카드 생성 스크립트
+build_promo_video.sh      영상 렌더 스크립트
 ```
 
 ## 실제 영업 시 교체하는 것
